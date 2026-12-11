@@ -137,7 +137,11 @@ export function Editorial({ data }: { data: CVData }) {
           )}
 
           {(data.skills.length > 0 || data.languages.length > 0) && (
-            <section className="grid grid-cols-2 gap-8">
+            <section
+              className={
+                data.skills.length > 0 && data.languages.length > 0 ? 'grid grid-cols-2 gap-8' : ''
+              }
+            >
               {data.skills.length > 0 && (
                 <div>
                   <SectionHeading>Skills</SectionHeading>
